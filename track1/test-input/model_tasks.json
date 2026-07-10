@@ -1,0 +1,18 @@
+[
+  {
+    "task_id": "model-factual",
+    "prompt": "Explain why databases use indexes, in two short sentences."
+  },
+  {
+    "task_id": "model-summary",
+    "prompt": "Summarize in exactly one sentence: A city council approved a pilot program for electric buses after months of public meetings. The program will begin with ten buses on two busy routes. Officials said they will measure reliability, maintenance costs, and rider satisfaction before expanding it."
+  },
+  {
+    "task_id": "model-ner",
+    "prompt": "Extract all named entities and their types from: Priya Raman met representatives from AMD in Austin on July 8, 2026."
+  },
+  {
+    "task_id": "model-code",
+    "prompt": "Write a Python function merge_sorted(a, b) that merges two sorted lists into one sorted list without using sorted()."
+  }
+]

@@ -1,0 +1,13 @@
+.codex/
+*.tar.gz
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+test-output/
+*/test-output/
+track1/test-output/
+track2/test-output/
+/track2/
+track1/slides/fireworksagent_overview_preview.png

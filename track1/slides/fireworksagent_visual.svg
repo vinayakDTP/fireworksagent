@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <rect width="1600" height="1200" fill="#0f172a"/>
+  <rect x="86" y="86" width="1428" height="1028" rx="34" fill="#111827"/>
+
+  <text x="150" y="205" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="800" fill="#ffffff">FireworksAgent</text>
+  <text x="153" y="258" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500" fill="#cbd5e1">Routing-first AI for broad natural language tasks</text>
+
+  <rect x="1020" y="150" width="375" height="72" rx="18" fill="#22c55e"/>
+  <text x="1075" y="195" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800" fill="#052e16">Accurate + Efficient</text>
+
+  <rect x="150" y="330" width="1300" height="690" rx="30" fill="#f8fafc"/>
+
+  <text x="195" y="410" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">The Problem</text>
+  <text x="195" y="464" font-family="Inter, Arial, sans-serif" font-size="28" fill="#334155">General-purpose agents face many task types at once.</text>
+  <text x="195" y="506" font-family="Inter, Arial, sans-serif" font-size="28" fill="#334155">Sending every prompt through the same heavy path wastes effort.</text>
+
+  <rect x="195" y="570" width="1210" height="135" rx="22" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="235" y="623" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#075985">Core Idea</text>
+  <text x="235" y="672" font-family="Inter, Arial, sans-serif" font-size="28" fill="#0f172a">Understand → route → answer locally when clear → use model reasoning when needed.</text>
+
+  <rect x="195" y="765" width="280" height="160" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="225" y="816" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" fill="#0f172a">Local Reasoning</text>
+  <text x="225" y="865" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">Fast answers for</text>
+  <text x="225" y="900" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">simple prompts.</text>
+
+  <rect x="505" y="765" width="280" height="160" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="535" y="816" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" fill="#0f172a">Task Routing</text>
+  <text x="535" y="865" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">Each prompt gets</text>
+  <text x="535" y="900" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">the right strategy.</text>
+
+  <rect x="815" y="765" width="280" height="160" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="845" y="816" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" fill="#0f172a">Model Reasoning</text>
+  <text x="845" y="865" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">Flexible prompts</text>
+  <text x="845" y="900" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">for harder tasks.</text>
+
+  <rect x="1125" y="765" width="280" height="160" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="1155" y="816" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="800" fill="#0f172a">Impact</text>
+  <text x="1155" y="865" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">Broad coverage</text>
+  <text x="1155" y="900" font-family="Inter, Arial, sans-serif" font-size="23" fill="#475569">with fewer tokens.</text>
+
+  <text x="195" y="980" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800" fill="#0f172a">Capabilities:</text>
+  <text x="358" y="980" font-family="Inter, Arial, sans-serif" font-size="24" fill="#334155">Factual Q&amp;A · Math · Sentiment · Summaries · Entities · Debugging · Logic · Code</text>
+</svg>
